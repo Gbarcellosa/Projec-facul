@@ -1,10 +1,11 @@
 // Mude a versao a cada deploy para forcar atualizacao do cache
-const CACHE_STATIC = "ecodenuncia-static-v4";
-const CACHE_DYNAMIC = "ecodenuncia-dynamic-v4";
+const CACHE_STATIC = "ecodenuncia-static-v5";
+const CACHE_DYNAMIC = "ecodenuncia-dynamic-v5";
 
 const ARQUIVOS_ESTATICOS = [
     "./denun.html",
     "./denuncia.html",
+    "./detalhes.html",
     "./pontos.html",
     "./sucesso.html",
     "./manifest.json",
@@ -14,9 +15,11 @@ const ARQUIVOS_ESTATICOS = [
     "./css/home.css",
     "./css/ponto.css",
     "./css/denuncia.css",
+    "./css/detalhes.css",
     "./script/config.js",
     "./script/home.js",
     "./script/ponto.js",
+    "./script/detalhes.js",
     "./script/foto.js",
     "./script/denuncia.js"
 ];
