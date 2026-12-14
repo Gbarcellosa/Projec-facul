@@ -45,7 +45,7 @@ function renderizarDetalhes(ponto) {
             <div class="hero-icon">
                 <i class="ph ${icone}" style="font-size:26px; color:#16a34a;"></i>
             </div>
-            <h2>${ponto.nome}</h2>
+            <h2>${escapar(ponto.nome)}</h2>
             <div class="status-row">
                 <div class="status-dot" style="background:${aberto ? '#22c55e' : '#ef4444'}"></div>
                 <span class="status-text" style="color:${aberto ? '#16a34a' : '#ef4444'}">
@@ -60,7 +60,7 @@ function renderizarDetalhes(ponto) {
                 <div class="info-icon"><i class="ph ph-map-pin"></i></div>
                 <div class="info-text">
                     <div class="label">Endereço</div>
-                    <div class="value">${ponto.endereco}</div>
+                    <div class="value">${escapar(ponto.endereco)}</div>
                 </div>
             </div>
             <div class="divider"></div>
@@ -68,7 +68,7 @@ function renderizarDetalhes(ponto) {
                 <div class="info-icon"><i class="ph ph-clock"></i></div>
                 <div class="info-text">
                     <div class="label">Horário de funcionamento</div>
-                    <div class="value">${ponto.horarioFuncionamento}</div>
+                    <div class="value">${escapar(ponto.horarioFuncionamento)}</div>
                 </div>
             </div>
             <div class="divider"></div>
@@ -76,7 +76,7 @@ function renderizarDetalhes(ponto) {
                 <div class="info-icon"><i class="ph ph-envelope"></i></div>
                 <div class="info-text">
                     <div class="label">CEP</div>
-                    <div class="value">${ponto.cep}</div>
+                    <div class="value">${escapar(ponto.cep)}</div>
                 </div>
             </div>
         </div>
@@ -86,7 +86,7 @@ function renderizarDetalhes(ponto) {
             <div class="badges">${gerarBadges(ponto.tiposAceitos)}</div>
         </div>
 
-        <button class="btn-maps" onclick="abrirMaps('${ponto.endereco}')">
+        <button class="btn-maps" onclick="abrirMaps('${escapar(ponto.endereco)}')">
             <i class="ph ph-map-trifold"></i> Abrir no Maps
         </button>
     `;

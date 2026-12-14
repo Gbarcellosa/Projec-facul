@@ -11,9 +11,17 @@ const API_URL = (() => {
 // Escapa texto vindo do usuario antes de colocar em innerHTML (evita XSS)
 // Escapa: & < > " ' / (barra evita quebra de atributo sem aspas)
 function escapar(texto) {
-    return String(texto ?? "").replace(/[&<>"'\/]/g, c => ({
-        "&": "&", "<": "<", ">": ">", '"': """, "'": "'", "/": "&#x2F;"
-    }[c]));
+    return String(texto ?? "").replace(/[&<>"'\/]/g, c => {
+        const entidades = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;",
+            "/": "&#x2F;"
+        };
+        return entidades[c];
+    });
 }
 
 // Sanitiza URL para uso seguro em href/src — permite apenas http/https, bloqueia javascript: data: etc.

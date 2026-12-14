@@ -1,6 +1,6 @@
 // Cores por tipo de residuo
 const CORES_TIPO = {
-    "Reciclavel": { classe: "green",  icone: "ph-recycle" },
+    "Reciclável": { classe: "green",  icone: "ph-recycle" },
     "Comum":      { classe: "red",    icone: "ph-trash" },
     "Entulho":    { classe: "orange", icone: "ph-building" },
 };

@@ -40,8 +40,8 @@ function renderizarResultado(data) {
         <div class="endereco-card">
             <i class="ph ph-map-pin" style="color:#16a34a; font-size:20px; flex-shrink:0;"></i>
             <div>
-                <strong>${cidade}</strong>
-                <span>${data.logradouro || ""} ${data.bairro ? "— " + data.bairro : ""}</span>
+                <strong>${escapar(cidade)}</strong>
+                        <span>${escapar(data.logradouro || "")} ${escapar(data.bairro ? "— " + data.bairro : "")}</span>
             </div>
         </div>
 
